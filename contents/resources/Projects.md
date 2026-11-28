@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-11-21
+last_modified_at: 2026-11-28
 
 hide_description: true
 hide_image: false
@@ -2163,6 +2163,12 @@ Policy, Prompt Interface]
 > 896. **RoboScript**: [World In-Context Learning for Agentic Robot Manipulation](https://archeone-ai.github.io/RoboScript/ "2026_11_09-Huazhong University of Science and Technology-Heng Fang") [Agentic Robot Manipulation, In-Context Learning, Learn in Context]
 > 897. **VTAM**: [Efficient Visuo-Tactile World-Action Models for Contact-Rich Manipulation without Tactile Pretraining](https://plan-lab.github.io/projects/vtam/ "2026_11_005-University of Illinois-Haoran Yuan") [VTAM, Contact-Rich Manipulation]
 > 898. **FLOMO**: [3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](https://flomo-wam.github.io/ "2026-Georgia Institute of Technology-Shitij Govil") [World Action Model, 3D Scene Flow, 3D Motion, Human Video, Robot Learning]
+> 899. **Force2Act**: [A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation](https://magiclab-nus.github.io/Force2Act/ "2026_11_22-National University of Singapore-Keerthi Vasan Murugan") [Robot Manipulation, Force-Aware Visuomotor Policy, Contact-rich Manipulation, Hybrid Force–position Policy]
+> 900. **DEX-X**: [Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction](https://dexx-code.github.io/dexx-code/ "2026_10_01-Tsinghua University-Ruoqu Chen") [Visual-Tactile Dexterous Manipulation, Reinforcement Learning, Learning from Human Demonstrations]
+> 901. **Dex-One2Many**: [Learning Dexterous Manipulation from a Single Human Demonstration](https://dex-one2many.github.io/ "2026_10_08-Seoul National University-Jusuk Lee") [Dexterous Manipulation, Single Human Demonstration, Real2Sim2Real]
+> 902. **SuperGPC**: [Training a humanoid autoregressive motion policy fast, on one GPU](https://www.dollhouserobots.com/posts/super-gpc "2026_11_25-Dollhouse Robotics") [humanoid autoregressive motion policy, GPU, SuperMimic]
+> 903. **Off-policy RL with online inference tuning**: [My Solution to the CoRL 2026 RoboEval Challenge](https://ilialarchenko.com/projects/roboeval2026/ "2026_11_08-Independent Researcher-Ilia Larchenko") [bimanual manipulation, VLA, off-policy reinforcement learning, behavioral metrics, Thompson samplings]
+> 904. **NDM Gym**: [Neural world models for controlling physical agents](https://frank-zy-dou.github.io/ndm-gym/ "2026-NDM Gym Contributors") [Neural world models, physical agents controller, human-object interaction]
 
 ## (2) Autonomous Driving
 
@@ -2409,6 +2415,8 @@ Policy, Prompt Interface]
 > 50. **Chimera**: [A voice grown from a simulated airway](https://www.chimera.audio/ "2026-jamesondh") [ultimate vocal synthesizer, sing, speak, beatbox]
 > 51. **Velxio**: [A free, open-source circuit and microcontroller simulator that runs entirely in your browser](https://velxio.dev/ "2026-Velxio") [Arduino, ESP32, Raspberry Pi, SPICE-accurate analog co-simulation]
 > 52. **CrommaCode**: [CrommaCode](https://cromma.ai/code/zh "2026-Cromma") [Agent, Vibe Coding]
+> 53. **zlib**: [A Z-Library CLI for you and your AI agents](https://zlib.heartleo.dev/ "2026-heartleo") [Z-library, Claude Code, Codex, Agent, Kindle]
+> 54. **Mathlib4**: [The math library of Lean 4](https://leanprover-community.github.io/ "2026-Lean Community") [Mathematical Library, Lean theorem prover, programming infrastructure]
 
 Continue reading [Papers](Papers.md){:.heading.flip-title}
 {:.read-more}

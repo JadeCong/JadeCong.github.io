@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-09-22
+last_modified_at: 2026-11-28
 
 hide_description: true
 hide_image: false
@@ -93,6 +93,7 @@ featured: false
 > 21. **CyberOrigin**: [Embodiments Manipulation Dataset](https://cyberorigin2077.github.io/ "2026_07-CyberOrigin") [Embodiments Manipulation, skeletal movement, RGB-D camera, home services, logistics industry, laboratory scenarios]
 > 22. **EgoSuite-Open100K**: [The Largest Fully-Annotated Open Egocentric Human Dataset for Physical AI](https://egosuite100k.lightwheel.ai/ "2026-LightwheelAI") [Egocentric Human Dataset, Physical AI]
 > 23. **EgoHTR**: [Egocentric 4D Demonstrations of Human Terrain Traversal](https://egohtr.github.io/ "2026_07_15-ETH Zurich-Alex Brandes") [Terrain Traversal, 4D Reconstruction, Human Motion Dataset, Mimic]
+> 24. **EgoStudy**: [How Does Scaling Egocentric Data Affect VLA and WAM Pretraining](https://puzhenyuan.github.io/EgoStudy-website/ "2026_11_23-Tsinghua University-Puzhen Yuan") [Egocentric human manipulation data, VLA, WAM, Robot Learning, Dexterous Robot Policy]
 
 Return to [Resources](index.md){:.heading.flip-title}
 {:.read-more}
