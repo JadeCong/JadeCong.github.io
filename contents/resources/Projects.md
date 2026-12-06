@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-06
 
 hide_description: true
 hide_image: false
@@ -256,6 +256,7 @@ featured: false
 > 206. **MOSS-TTS-Nano**: [A multilingual tiny speech generation model for realtime voice cloning, CPU-friendly deployment, and lightweight product integration](https://openmoss.ai/MOSS-TTS-Nano-Demo/ "2026_03_20-SII-OpenMOSS Team") [speech generation model, ealtime voice cloning]
 > 207. **Male CNS Connectome**: [Male fruit fly CNS cell types](https://male-cns.janelia.org/ "2026-University of Cambridge") [connectome, entire male Drosophila central nervous system, central brain, optic lobes, ventral nerve cord]
 > 208. **SADL**: [On the Demand-Supply Geometry of Representation Collapse](https://zju3dv.github.io/SADL/ "2026_11_16-Zhejiang University-Junhan Sun") [Joint-Embedding Predictive Architectures, Supply And Demand Loss]
+> 209. **CellGemma**: [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](https://deepmind.google/models/gemma/cellgemma/ "2026-Google DeepMind-Eric Wang") [autoregressive language model, predicting transcriptional responses, cancer biology]
 
 ## (2) Agents
 
@@ -1256,6 +1257,7 @@ Navigation and Collaboration, Photorealistic and Dynamic Urban Environments]
 > 105. **RetargetingKit**: [Real-time human-to-robot motion retargeting, built on robokit](https://openrobokit.com/retargetingkit/ "2026-openrobokit") [recorded motion, real-time teleoperation, human motion, robot hands, arms, humanoids]
 > 106. **GraspKit**: [An end-to-end toolkit for manipulation across various robot embodiments, including grippers and dexterous hands](https://openrobokit.com/graspkit/ "2026-openrobokit") [synthesizes grasps, plans trajectories, trains policies, deployed in simulation or on real robots]
 > 107. **RoboSkills**: [A low-cost, minimal skillset for agentic robotics](https://openrobokit.com/roboskills/ "2026-openrobokit") [agent workflows, agent tools, robotics]
+> 108. **SimSure**: [Towards Behavior Guarantees for Interactive 3D Assets](https://sjauhri.github.io/simsure/ "2026_11_02-Technical University of Munich-Snehal Jauhri") [3D Assets, image-to-3D model, obot task generation,, Simulation]
 
 # AIRobotics
 
@@ -2169,6 +2171,17 @@ Policy, Prompt Interface]
 > 902. **SuperGPC**: [Training a humanoid autoregressive motion policy fast, on one GPU](https://www.dollhouserobots.com/posts/super-gpc "2026_11_25-Dollhouse Robotics") [humanoid autoregressive motion policy, GPU, SuperMimic]
 > 903. **Off-policy RL with online inference tuning**: [My Solution to the CoRL 2026 RoboEval Challenge](https://ilialarchenko.com/projects/roboeval2026/ "2026_11_08-Independent Researcher-Ilia Larchenko") [bimanual manipulation, VLA, off-policy reinforcement learning, behavioral metrics, Thompson samplings]
 > 904. **NDM Gym**: [Neural world models for controlling physical agents](https://frank-zy-dou.github.io/ndm-gym/ "2026-NDM Gym Contributors") [Neural world models, physical agents controller, human-object interaction]
+> 905. **Cleo**: [From Robot-Use To Robot-Dev Agents](https://cleo.blog/ "2026-UC Berkeley-Junyi Zhang") [Robot-Dev Agents, reactive control, precision manipulation, multi-arm coordination]
+> 906. **FMP**: [Flow-Matching Motion Prior for Humanoid Control](https://fmp-humanoid.github.io/ "2026_11_28-ETH Zurich-Jin Cheng") [Humanoid, Reinforcement Learning, Motion Prior, Flow Matching]
+> 907. **Pixel Code Policy**: [Discovering Simple Visuomotor Programs from Demonstrations](https://jianghanxiao.github.io/pixel-code-policy/ "2026_11_30-Columbia University-Hanxiao Jiang") [Robot Learning, Human Demonstration, Contact-rich Manipulation, Simple Visuomotor Programs]
+> 908. **LEAP**: [Lean as Policy for Verifiable Robot Control](https://lean-as-policy.github.io/ "2026_11_26-Nanyang Technological University-Weichen Fan") [Verifiable Robot Control, Robot Manipulation, Robot Learning, VLAs, Human Teleoperation]
+> 909. **Agentic LongLive**: [Asynchronous Agentic Memory for Long Video Generation](https://nvlabs.github.io/LongLive/Agentic-LongLive/ "2026_11_25-NVIDIA-Shaoteng Liu") [video generator, memory agent, running in parallel]
+> 910. **RoMA**: [VLM as Universal Robot Policy via Environment Scaling](https://vlm-as-policy.github.io/RoMA/ "2026_11_30-Nanyang Technological University-Siyuan Hu") [Universal Robot Policy, Robot Learning, VLMs, Human Demonstration, Closed-loop Physical Reasoning]
+> 911. **Holosoma-Tracker**: [Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://amazon-far.github.io/holosoma-tracker/ "2026_11_30-Amazon FAR-Jinkun Cao") [Humanoid Whole-body Tracking, Human Motion, Teleopeartion]
+> 912. **DexScale**: [A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](https://dex-scale-framework.github.io/ "2026_12_02-NVIDIA-Sam Mady") [Robot Learning, Reinforcement Learning, LLM agents, Agentic Orchestration, Long-running Autoresearch, Continual Learning]
+> 913. **ViSiR-Parkour**: [Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour](https://visir-parkour.github.io/ "2026_12_02-University of Toronto-Haitong Wang") [Legged Robots, In-the-wild Parkour, Sim-toReal, Curriculum Learning, Visual Locomotion]
+> 914. **Contrastive Direction Steering**: [Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction](https://berkegokmen1.github.io/contrastive-direction-steering/ "2026_11_29-UC Berkeley-Ahmet Berke G ̈okmen") [Generalist Robot Policy, Manipulation Skills, VLA]
+> 915. **SOLE Searching**: [imulated Foot Drops for Perceptive Humanoid Locomotion](https://genrobo.github.io/SOLE/ "2026_12_01-National University of Singapore-Shivam Sood") [Perceptive Humanoid Locomotion, Reinforcement Learning, Simulation]
 
 ## (2) Autonomous Driving
 
@@ -2417,6 +2430,7 @@ Policy, Prompt Interface]
 > 52. **CrommaCode**: [CrommaCode](https://cromma.ai/code/zh "2026-Cromma") [Agent, Vibe Coding]
 > 53. **zlib**: [A Z-Library CLI for you and your AI agents](https://zlib.heartleo.dev/ "2026-heartleo") [Z-library, Claude Code, Codex, Agent, Kindle]
 > 54. **Mathlib4**: [The math library of Lean 4](https://leanprover-community.github.io/ "2026-Lean Community") [Mathematical Library, Lean theorem prover, programming infrastructure]
+> 55. **google-pro-helper**: [An open-source project from the GitHub Signals archive](https://githubsignals.io/repo/mmdoctor/google-pro-helper/ "2026-mmdoctor") [Developer Tools, Productivity, Automation, CLI]
 
 Continue reading [Papers](Papers.md){:.heading.flip-title}
 {:.read-more}
