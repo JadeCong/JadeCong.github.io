@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 
 hide_description: true
 hide_image: false
@@ -2150,7 +2150,7 @@ Articulated Object Manipulation, Force-Informed Learning]
 > 882. **Recova**: [Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://www.liuisabella.com/Recova/ "2026_10_01-University of California-Isabella Liu") [Autonomous Robotic Manipulation, Agent-Guided Failure Recovery, Scalable Failure Exploration, Physical Grounding, Digital Twin, Robot Learning]
 > 883. **8SeeBFM**: [Behavior Foundation Model That Sees](https://capfab.github.io/seebfm-media/ "2026_11-VinRobotics-Thanh Ly") [Behavior Foundation Model, Humanoid
 Policy, Prompt Interface]
-> 884. **ATLAS**: [Agentic Harness for Whole‑Body Intelligence from Human Video](https://atlas-humanoid.github.io/ "2026_11-UC Berkeley-Junli Ren") [Whole‑Body Intelligence, Human Video, Agentic Harness, Robot Learning]
+> 884. **ATLAS**: [Agentic Harness for Whole‑Body Intelligence from Human Video](https://atlas-humanoid.github.io/ "2026_11_29-UC Berkeley-Junli Ren") [Whole‑Body Intelligence, Human Video, Agentic Harness, Robot Learning]
 > 885. **Humanoid Goalkeeper**: [Learning from Position Conditioned Task-Motion Constraints](https://humanoid-goalkeeper.github.io/Goalkeeper/ "2026_03_14-The University of Hong Kong-Junli Ren") [Reinforcement Learning, Humanoid Robots, Autonomous Goalkeeping]
 > 886. **Ropedia Xperience 2**: [A Gold Standard for Scaling Physical AI Environments and Behaviors](https://ropedia.com/xperience/2-research/ "2026_11_12-Ropedia Research Team") [Human Behavior Demonstration, Interactive Simulation Environments, Physical AI Data Collection]
 > 887. **DISCO**: [Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions](https://distilled-search.github.io/ "2026_10_19-CMU-Kallol Saha") [Robot Learning, Robot Planning, Policy Learning, Long-horizon Manipulation]
@@ -2182,6 +2182,12 @@ Policy, Prompt Interface]
 > 913. **ViSiR-Parkour**: [Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour](https://visir-parkour.github.io/ "2026_12_02-University of Toronto-Haitong Wang") [Legged Robots, In-the-wild Parkour, Sim-toReal, Curriculum Learning, Visual Locomotion]
 > 914. **Contrastive Direction Steering**: [Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction](https://berkegokmen1.github.io/contrastive-direction-steering/ "2026_11_29-UC Berkeley-Ahmet Berke G ̈okmen") [Generalist Robot Policy, Manipulation Skills, VLA]
 > 915. **SOLE Searching**: [imulated Foot Drops for Perceptive Humanoid Locomotion](https://genrobo.github.io/SOLE/ "2026_12_01-National University of Singapore-Shivam Sood") [Perceptive Humanoid Locomotion, Reinforcement Learning, Simulation]
+> 916. **RoboHome**: [Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation](https://roboparty.github.io/RoboHome/ "2026_11_27-RoboParty-Haifeng Zhang") [Whole-Home Simulation Scene, Data Generation, Embodied Long-Horizon Loco-Manipulation]
+> 917. **PartyMimic**: [One whole-body tracking policy](https://roboparty.github.io/PartyMimic/ "2026-RoboParty") [whole-body tracking policy, MuJoCo, mjlab, Sim2Real]
+> 918. **FineDex**: [Bridging Fine-Grained Human–Object Interaction Generation to Dexterous Humanoid Manipulation](https://finedex.github.io/ "2026_11_25-UC Berkeley-Yujia Zeng") [uman–Object Interaction Generation, Dexterous Humanoid Manipulation, Robot Learning, Human Demonstrations]
+> 919. **Reasoning on Call**: [Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://exploreing2333.github.io/RoC/ "2026_11_19-Wuhan University-Zilang Cen") [Agentic Robot Control, Long-Horizon Robot Manipulation, Correcting Robot Execution, Subtask Planning, Robot Learning]
+> 920. **METATRON**: [A Promptable Whole-Body Execution Layer for Humanoids](https://research.nvidia.com/labs/par/projects/metatron/ "2026_10_27-NVIDIA-Chen Tessler") [Promptable Whole-Body Execution Layer, Robot Control, LLM, Humanoid Robot]
+> 921. **AnyShot**: [High-Precision Throwing Across Diverse Motions and Arbitrary Positions](https://artixzhang.github.io/anyshot/ "2026-HKUST-Artix Zhang") [multi-spot shots, long-range shooting, Humanoid Robot, Robot Learning]
 
 ## (2) Autonomous Driving
 
