@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 
 hide_description: true
 hide_image: false
@@ -2188,6 +2188,12 @@ Policy, Prompt Interface]
 > 919. **Reasoning on Call**: [Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://exploreing2333.github.io/RoC/ "2026_11_19-Wuhan University-Zilang Cen") [Agentic Robot Control, Long-Horizon Robot Manipulation, Correcting Robot Execution, Subtask Planning, Robot Learning]
 > 920. **METATRON**: [A Promptable Whole-Body Execution Layer for Humanoids](https://research.nvidia.com/labs/par/projects/metatron/ "2026_10_27-NVIDIA-Chen Tessler") [Promptable Whole-Body Execution Layer, Robot Control, LLM, Humanoid Robot]
 > 921. **AnyShot**: [High-Precision Throwing Across Diverse Motions and Arbitrary Positions](https://artixzhang.github.io/anyshot/ "2026-HKUST-Artix Zhang") [multi-spot shots, long-range shooting, Humanoid Robot, Robot Learning]
+> 922. **Robota-RSI**: [Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://robota-ai.github.io/robota-rsi/ "202_12_08-NVIDIA-Yunze Liu") [recursive self-improvemen, Robot-Use Agents, Pre-Training, Consolidation, Post-Training]
+> 923. **TouchWAM**: [Unification Unlocks Scale for Tactile Dexterous World Action Models](https://www.phanes-ai.com/touchwam/ "202_12_06-Harbin Institute of Technology-Jianyi Zhou") [tactile dexterous manipulation, WAM, scalable visual tactile estimation, egocentric human video]
+> 924. **CURRY**: [A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation](https://terryzhang30.github.io/curry/ "2026_12_04-The Hong Kong University of Science and Technology-Zhixing Zhang") [Humanoid loco-manipulation, alance-critical whole-body control, Robot Learning, Whole-Body Loco-Manipulation]
+> 925. **R2SI**: [Recursive Robot Self-Improvement via a Bi-Level Agentic System with Agent–Model Co-Evolution](https://r2si.worldscape.io/ "2026_10_24-Manifold AI Team") [Recursive Robot Self-Improvement, Bi-Level Agentic System, Agent–Model Co-Evolution]
+> 926. **InterMimicGen**: [Scaling humanoid loco-manipulation through self-evolving motion imitation](https://sirui-xu.github.io/InterMimicGen/ "2026_10_05-University of Illinois-Yucheng Zhang") [humanoid loco-manipulation, self-evolving motion imitation, humanoid robot learning]
+> 927. **Robbyant**: [Building One Brain for All Robots](https://www.robbyant.com/ "2026-Robbyant") [Full‑stack embodied intelligence, spatial perception, action models, environmental reward, robot assistants, everyday life]
 
 ## (2) Autonomous Driving
 
