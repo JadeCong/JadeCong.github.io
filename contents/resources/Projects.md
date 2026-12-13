@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 
 hide_description: true
 hide_image: false
@@ -1146,6 +1146,9 @@ featured: false
 > 118. **Jumper**: [Jumper Robot](https://kingkong.tech/jumper "2026-KingKong Technology") [Jumper Robot, Design, Simulation]
 > 119. **ANR Robot**: [An autonomous robot capable of human-level dexterity, planning, and understanding](https://anrrobot.com/index.html) [Autonomous Robot, Human-level Dexterity, Planning, Understanding]
 > 120. **SO-ARM102**: [A robot platform for programming and manipulation](https://robonine.com/zh/ "2026-Robonine") [Assembly, Programming, Robot Manipulation]
+> 121. **OpenBot**: [Open-source robots that use your phone as their brain](https://www.openbot.org/ "2026-OpenBot") [Smartphone, Robot]
+> 122. **Petoi**: [Programmable Robot Pets for Everyone to Build & Code](https://www.petoi.com/ "2026-Petoi LLC") [Programmable Robot Pets]
+> 123. **ottodiy**: [An open source robot with an epic personality, a true companion for learning technology and creativity](https://www.ottodiy.com/ "2026-Otto DIY") [robot, companion, robot learning]
 
 ## (2) Software
 
@@ -2194,6 +2197,14 @@ Policy, Prompt Interface]
 > 925. **R2SI**: [Recursive Robot Self-Improvement via a Bi-Level Agentic System with Agent–Model Co-Evolution](https://r2si.worldscape.io/ "2026_10_24-Manifold AI Team") [Recursive Robot Self-Improvement, Bi-Level Agentic System, Agent–Model Co-Evolution]
 > 926. **InterMimicGen**: [Scaling humanoid loco-manipulation through self-evolving motion imitation](https://sirui-xu.github.io/InterMimicGen/ "2026_10_05-University of Illinois-Yucheng Zhang") [humanoid loco-manipulation, self-evolving motion imitation, humanoid robot learning]
 > 927. **Robbyant**: [Building One Brain for All Robots](https://www.robbyant.com/ "2026-Robbyant") [Full‑stack embodied intelligence, spatial perception, action models, environmental reward, robot assistants, everyday life]
+> 928. **UpMimic**: [Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human–Object Interactions](https://yuxuan-xue.com/upmimic/ "2026_12_10-Impossible Inc-Junyu Zhang") [unified physicsbased framework, Heterogeneous Motion, Human–object interactio, Robot Learnng]
+> 929. **EMR**: [Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://rcl-robotics.github.io/emr-project/ "2026_12_02-Southeast University-Zuxing Lu") [Motion Retargeting, Humanoids, Dexterous Hands, locomotion, dexterous manipulation, whole-body human-object interaction]
+> 930. **Humanoid World**: [A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://humanoidworld.github.io/ "2026_12_07-Nanyang Technological University-Kuangji Zuo") [Benchmark, Humanoid Loco-Manipulation, Dexterous Manipulation, Simulation, Robot Learning]
+> 931. **EmbodiVerse**: [Benchmarking General Physical Intelligence for Open-World Embodiments](https://embodiverse.github.io/ "2026_12_02-MirroS-Chengyang Li") [Benchmark, General Physical
+Intelligence, Open-World Embodiments, comprehensive real-to-sim pipeline]
+> 932. **StyleWarp**: [Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://www.opentrain.ai/papers/stylewarp-phase-aligned-gait-models-for-stylized-velocity-controllable-robot-loc--arxiv-2612.06111/ "2026_12_03-David M ̈uller") [Robot Locomotion, Reinforcement Learning, Robot Learning]
+> 933. **Humanoid Boxing Defense**: [Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense](https://azizanlab.github.io/humanoid-boxing-defense/ "2026_12_05-MIT-Kai S. Yun") [Humanoid Boxing Defense, Human Reference Motions, Robot Learning, Reinforcement Learning]
+> 934. **TactileSim**: [Scaling touch for robot dexterity through simulation](https://tactilesim.github.io/ "2026-NVIDIA-Jessica Yin") [Dexterous Manipulation, Robot Learning, Touch, Robot Dexterity, Simulation]
 
 ## (2) Autonomous Driving
 
