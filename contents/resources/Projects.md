@@ -25,7 +25,7 @@ accent_image:
 # related_posts:
 # redirect_from:
 # excerpt_separator:
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-31
 
 hide_description: true
 hide_image: false
@@ -257,6 +257,8 @@ featured: false
 > 207. **Male CNS Connectome**: [Male fruit fly CNS cell types](https://male-cns.janelia.org/ "2026-University of Cambridge") [connectome, entire male Drosophila central nervous system, central brain, optic lobes, ventral nerve cord]
 > 208. **SADL**: [On the Demand-Supply Geometry of Representation Collapse](https://zju3dv.github.io/SADL/ "2026_11_16-Zhejiang University-Junhan Sun") [Joint-Embedding Predictive Architectures, Supply And Demand Loss]
 > 209. **CellGemma**: [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](https://deepmind.google/models/gemma/cellgemma/ "2026-Google DeepMind-Eric Wang") [autoregressive language model, predicting transcriptional responses, cancer biology]
+> 210. **360°-JEP**:[Latent Prediction Is All You Need](https://deepcybo-physai.github.io/360-JEPA/ "2026-Wuhan University") [panoramic representation learning, omnidirectional vision, joint-embedding predictive architectures, self-supervised learning, spherical geometry]
+> 211. **OpenWALDO**: [The first open-source AI project and community](https://openwaldo.org/ "2026-OpenWALDO Community") [Soure Code, Training Data, Open Tools, Weights, Artifacts, LIcenses, Origins]
 
 ## (2) Agents
 
@@ -591,6 +593,15 @@ featured: false
 > 329. **REA**: [Reverse Engineer Anything: REA gives your agent the tools to inspect a program and explain what it does](https://rea.tools/ "2026-morluto") [One MCP for reverse engineering across binaries, applications, runtime behavior]
 > 330. **Pen**: [An agentic canvas for building bold ideas](https://www.pen.dev/ "2026-High Agency") [Agentic Canvas, Build Ideas]
 > 331. **Cue**: [Personal AI Agent](https://cue.im/ "2026-Manus AI") [Mail, Phone, Wallet, PC]
+> 332. **FreeHand**: [The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/ "2026_11_09-Xi’an Jiaotong University-Zezi Zeng") [Agent Harnesses, Prompts]
+> 333. **Freefall**: [The free, open-source AI agent for your Mac](https://freefall.run/ "2026-Freefall") [watches the screen, acts in your apps, checks]
+> 334. **NOCA**: [A CLI, agent runtime, and three target-side controllers for computer-use automation](https://docs.nvidia.com/noca/docs/overview "2026-NVIDIA") [OpenShell, registers target machiens, configures model routing, start tasks, sandboxes]
+> 335. **Skyfall**: [A computer-use agent that lives in your menu bar](https://skyfallmac.github.io/ "2026-Skyfall") [Reads the screen, Plans on your Mac, shows you the next action]
+> 336. **Opensky**: [Your computer, by voice](https://saadkamal.github.io/opensky/ "2026-Opensky") [Say what you want, type it, see your screen, does the clicking, OpenAI Skydive, Mac, Windows, Linux]
+> 337. **DeskDive**: [Native Rust desktop control for any model](https://deskdive.dev/ "2026-Deskdive") [Linux, macOS, Windows, Real-time voice, screen observation]
+> 338. **DiveMakeUp**: [Full-auto AI Computer Use, in a single sentence](https://dive.makeup/ "2026-") [AI companion, Desktop, See your screen, real-time voice, screen annotation]
+> 339. **Nanolize**: [Nanolize Code with Agents](https://nvlabs.github.io/nanolize/ "2026-NVLabs") [Rewrite any repo, half the tokens, preserve all behaviors]
+> 340. **Taku OS**: [An Android system built for agents](https://docs.taku.ai/ "2026-Taku AI") [Open-source operating system, Mobile Phone, AI era]
 
 ## (3) AIGC
 
@@ -1149,6 +1160,10 @@ featured: false
 > 121. **OpenBot**: [Open-source robots that use your phone as their brain](https://www.openbot.org/ "2026-OpenBot") [Smartphone, Robot]
 > 122. **Petoi**: [Programmable Robot Pets for Everyone to Build & Code](https://www.petoi.com/ "2026-Petoi LLC") [Programmable Robot Pets]
 > 123. **ottodiy**: [An open source robot with an epic personality, a true companion for learning technology and creativity](https://www.ottodiy.com/ "2026-Otto DIY") [robot, companion, robot learning]
+> 124. **Nova**: [3D-printed desktop robot that chats, tracks, and emotes](https://www.novarobot.co.uk/ "2026-United Robotics") [Companionship, Robot]
+> 125. **Rapiro**: [The Programmable DIY Robot Kit with Endless Possibilities](https://www.rapiro.com/ "2026-Rapiro") [Cute, Affordable, Humanoid Robot]
+> 126. **Valera**: [A social robot](https://valera.readthedocs.io/en/latest/ "2023-Nefedovs family") [Cheap, Affordable, Easy to build]
+> 127. **OpenArmX**: [A modular dual-arm robotic manipulation platform ](https://openarmx.github.io/ "2026-Chengdu Changshu Robotics") [ROS2, Robotics Research, Physical AI, Industrial Algorithm Validation]
 
 ## (2) Software
 
@@ -1261,6 +1276,9 @@ Navigation and Collaboration, Photorealistic and Dynamic Urban Environments]
 > 106. **GraspKit**: [An end-to-end toolkit for manipulation across various robot embodiments, including grippers and dexterous hands](https://openrobokit.com/graspkit/ "2026-openrobokit") [synthesizes grasps, plans trajectories, trains policies, deployed in simulation or on real robots]
 > 107. **RoboSkills**: [A low-cost, minimal skillset for agentic robotics](https://openrobokit.com/roboskills/ "2026-openrobokit") [agent workflows, agent tools, robotics]
 > 108. **SimSure**: [Towards Behavior Guarantees for Interactive 3D Assets](https://sjauhri.github.io/simsure/ "2026_11_02-Technical University of Munich-Snehal Jauhri") [3D Assets, image-to-3D model, obot task generation,, Simulation]
+> 109. **Spot Micro Controller**: [Spot Micro Controller](https://runeharlyk.github.io/SpotMicroESP32-Leika/ "2025-Rune Harlyk") [Controller, Animation]
+> 110. **UW Lab**: [A Unified Simulation Framework for Interactive Robot Learning Environments](https://uw-lab.github.io/UWLab/main/index.html "2026_12_29-UW Lab Project Developers") [robots, assets, learning code, benchmark tasks, robot learning]
+> 111. **OpenWrt**: [A Linux operating system targeting embedded devices](https://openwrt.org/ "2026_12_12-OpenWrt") [fully writable filesystem, package management, framework, full customization]
 
 # AIRobotics
 
@@ -2205,6 +2223,33 @@ Intelligence, Open-World Embodiments, comprehensive real-to-sim pipeline]
 > 932. **StyleWarp**: [Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://www.opentrain.ai/papers/stylewarp-phase-aligned-gait-models-for-stylized-velocity-controllable-robot-loc--arxiv-2612.06111/ "2026_12_03-David M ̈uller") [Robot Locomotion, Reinforcement Learning, Robot Learning]
 > 933. **Humanoid Boxing Defense**: [Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense](https://azizanlab.github.io/humanoid-boxing-defense/ "2026_12_05-MIT-Kai S. Yun") [Humanoid Boxing Defense, Human Reference Motions, Robot Learning, Reinforcement Learning]
 > 934. **TactileSim**: [Scaling touch for robot dexterity through simulation](https://tactilesim.github.io/ "2026-NVIDIA-Jessica Yin") [Dexterous Manipulation, Robot Learning, Touch, Robot Dexterity, Simulation]
+> 935. **RISE**: [Test-Time Motion Steering for Perceptive Humanoid Fall Recovery](https://osheraz.github.io/RISE/ "2026_10_21-University of Michigan-Osher Azulay") [Humanoid, Simulation, Real-World Demonstration, Visual Diffusion Planner]
+> 936. **Robodive**: [Real-Time Zero-Oracle Robot-Use Agent Harness](https://opendcai.github.io/Robodive/ "2026-OpenDCAI") [streams actions, tracks objects, redirects motion, joint encoders, visual feedback]
+> 937. **SuperVisualMimic**: [Learning Perceptive Humanoid Control in Hours](https://supervisualmimic.github.io/ "2026_12_15-Yale University-Yilang Liu") [Humanoid whole-body control, Robot Learning, image-conditioned humanoid controllers]
+> 938. **SuperSafe**: [Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://supersafe-humanoid.github.io/ "2026_12_14-UC Berkeley-Sangli Teng") [humanoid whole-body control, human motions, humanoid motion tracking]
+> 939. **Ora**: [Real-Time, Long-Context Robot Intelligence](https://ora-omni.github.io/ "2026-UC Berkeley-Haoru Xue") [Realtime Omni Action Model, Visual-textual Reasoning, Dexterous Manipulation, Robot Demonstrations, Reinforcement Learning]
+> 940. **Optimist**: [An Open-Source Model for Controlling Any Robot, Zero-Shot](https://maxsobolmark.com/optimist/ "2026-Carnegie Mellon University-Max Sobol Mark") [Zero-Shot, Control Any Robot, Open-source Robot Policy]
+> 941. **FAR-1 Manipulation**: [Toward Scalable and Deployable Physical AI](https://far.amazon/blog/far-1-manipulation/ "2026_12_16-Amazon FAR") [Robotics-native Omni Model, Manipulation Policy]
+> 942. **Real2Worlds2Real**: [Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://real2worlds2real.github.io/ "2026_11_26-UC Berkeley-Jinzhong Gu") [Robot Manipulation Learning, Policy Learning, self-improving agentic framework, visual observations, task descriptions, visual and execution feedback, refine geometry and physical behavior]
+> 943. **DexNDF**: [Object-Aware Geometric Dexterous Hand Priors](https://circle-group.github.io/research/DexNDF/ "2026_13_03-Imperial College London-Zuhao Liu") [Learning dexterous manipulation priors, embodiment-specific embeddings]
+> 944. **SuperSONIC**: [Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation](https://nvlabs.github.io/SuperSONIC/ "2026_12_18-NVIDIA-Zhengyi Luo") [Autonomous humanoids operating, imitation learning, visual demonstrations, reinforcement learning, humanoid loco-manipulation, whole-body motion,  general-purpose humanoid intelligence, humanoid autonomy]
+> 945. **PredActor**: [Predictive Action Diffusion for Steerable Onboard Humanoid Control](https://masteryip.github.io/predactor.github.io/ "2026_10_05-Harbin Institute of Technology-Lei Ye") [motion generation, humanoid control, predictive action diffusion policy]
+> 946. **InterEvolve**: [Test-Time Evolution of Reward Programs for Humanoid Loco-Manipulation](https://sirui-xu.github.io/InterEvolve/ "2026_10_04-University of Illinois-Zhuo Lin") [humanoid loco-manipulation, bject-aware forward-backward (FB) behavioral foundation model]
+> 947. **DynamicVLA**: [A Vision-Language-Action Model for Dynamic Object Manipulation](https://www.infinitescript.com/project/dynamic-vla/ "2026_10_01-Nanyang Technological University-Haozhe Xie") [VLAs, dynamic object manipulation]
+> 948. **MimicDuo**: [Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes](https://mimicduo.github.io/ "2026_12_29-Tsinghua University-Yufei Jia") [Differentiable Physics, Whole-Body Motion Tracking, Two-Horizon Training, Engine–Algorithm Co-Design, Humanoid Robots]
+> 949. **MimicNow**: [ull-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://mimicnow.github.io/ "2026_12_23-UC Berkeley-Yen-Jen Wang") [humanoid motion-tracking framework, simulation with zero failures]
+> 950. **Pi 1.0**: [Action-native pre-training for long-horizon reasoning and dexterous control](https://www.pi.website/blog/pi1 "2026_12_16-Physical Intelligence") [action-native multi-modal model, perception, embodied reasoning, dexterous control]
+> 951. **MuscleMimic**: [Unlocking full-body musculoskeletal motor learning at scale](https://cnai.epfl.ch/mm-blog/ "2026_12_11-Brain Mind Institute-Chengkun Li") [whole-body musculoskeletal models, motion imitation, whole-body muscle-driven control]
+> 952. **Narcissus**: [Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://jin-cao-tma.github.io/narcissus/ "2026_12_16-NVIDIA-Jin Cao") [Real-to-Sim, Sim-to-Real, Embodied Agents,  Agent Evolution]
+> 953. **VTA**: [Grounding Video Foundation Models for Generalizable Robot Manipulation](https://visual-thought-action-model.github.io/ "2026_12_17-ByteDance Seed-Juncheng Mu") [video foundation models, manipulation knowledge, robot demonstrations, agentic framework, high-frequency feedback control]
+> 954. **Xiaomi-Robotics-2**: [A Generalist Robot Foundation Model for the Real World](https://robotics.xiaomi.com/xiaomi-robotics-2.html "2026_12_30-Xiaomi") [Generalist Robot Foundation Model, Real World, Simulation]
+> 955. **INTACT-zero**: [Zero-shot sim-to-real manipulation with a ~18M policy](https://roboparty.github.io/INTACT-Zero/ "2026-Roboparty") [Sim-to-real, manipulation, zero-shot]
+> 956. **Flow-GRPO**: [Training Flow Matching Models via Online RL](https://github.com/yifan123/flow_grpo "") [online policy gradient, Reinforcement Learning, Ordinary Differential Equation, Stochastic Differential Equation]
+> 957. **General Instinct**: [Deployment infrastructure for Physical AI](https://general-instinct.com/ "2026-General Instinct") [large-scale robot post-training, robotics deployment]
+> 958. **DexScale**: [A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](https://nvlabs.github.io/DexScale/ "2026-NVIDIA") [Continual Robot Learning, Framework, Create Task, Train Policy, Simulation]
+> 959. **DexRL**: [From learning code to robot skills](https://nvlabs.github.io/DexRL/ "2026-NVIDIA") [algorithms, model graphs, replay and checkpoints, Policy]
+> 960. **Fabrics**: [Reactive robot control, batched on the GPU](https://nvlabs.github.io/Fabrics/ "2026-NVIDIA") [geometric fabric controllers, batched GPU policy layer]
+> 961. **Dex**: [Trained to deployed](https://nvlabs.github.io/Dex/ "2026-NVIDIA") [Compose Task, Isaac Lab, Zero-code deployment]
 
 ## (2) Autonomous Driving
 
@@ -2454,6 +2499,14 @@ Intelligence, Open-World Embodiments, comprehensive real-to-sim pipeline]
 > 53. **zlib**: [A Z-Library CLI for you and your AI agents](https://zlib.heartleo.dev/ "2026-heartleo") [Z-library, Claude Code, Codex, Agent, Kindle]
 > 54. **Mathlib4**: [The math library of Lean 4](https://leanprover-community.github.io/ "2026-Lean Community") [Mathematical Library, Lean theorem prover, programming infrastructure]
 > 55. **google-pro-helper**: [An open-source project from the GitHub Signals archive](https://githubsignals.io/repo/mmdoctor/google-pro-helper/ "2026-mmdoctor") [Developer Tools, Productivity, Automation, CLI]
+> 56. **OpenUU**: [Free, open-source remote desktop that can put a single app from another computer on your screen as a real window](https://openuu.1kb.ren/ "2026-OpenUU") [Remote Desktop, Browser]
+> 57. **Magnitude**: [Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs](https://magnitude.dev/ "2026-Magnitude AI") [Open Models, Own Hardware]
+> 58. **Stirling PDF**: [The open core PDF editor you can run on your own servers](https://www.stirling.com/ "2026-Stirling PDF Inc") [Edit, Sign, Automate, Private]
+> 59. **PPT Master**: [AI generates native PowerPoint from any document](https://hugohe3.github.io/ppt-master-examples/ "2026-Hugo He") [documents, PowerPoint, native shapes, transitions, animations, data-backed charts and tables]
+> 60. **UI//UX Pro Max**: [Searchable database of UI styles, color palettes, font pairings, chart types, and UX guidelines](https://www.uupm.cc/ "2026-NextLevelBuilder Core Team") [Beautiful Interfaces, AI-powered design recommendations]
+> 61. **OpenDesign**: [OpenDesign](https://open-design.ai/studio/tv/ "2026-OpenDesign") [Games, Videos, Movies, Advertisments, Comics]
+> 62. **Manggo**: [Read anywhere, Translate in place](https://manggo.pylogmon.cn/ "2026-Manggo") [Translate, Browsers, PDFs, Charts]
+> 63. **Humanoit Editor**: [Human Character Editor](https://humanoit.dev/ "2026-Humanoit") [3D Characters, Browser, Shape faces and bodies, Style hair and clothing, Preview Motion]
 
 Continue reading [Papers](Papers.md){:.heading.flip-title}
 {:.read-more}
