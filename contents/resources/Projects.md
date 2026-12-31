@@ -2250,6 +2250,7 @@ Intelligence, Open-World Embodiments, comprehensive real-to-sim pipeline]
 > 959. **DexRL**: [From learning code to robot skills](https://nvlabs.github.io/DexRL/ "2026-NVIDIA") [algorithms, model graphs, replay and checkpoints, Policy]
 > 960. **Fabrics**: [Reactive robot control, batched on the GPU](https://nvlabs.github.io/Fabrics/ "2026-NVIDIA") [geometric fabric controllers, batched GPU policy layer]
 > 961. **Dex**: [Trained to deployed](https://nvlabs.github.io/Dex/ "2026-NVIDIA") [Compose Task, Isaac Lab, Zero-code deployment]
+> 962. **BEHAVIOR Humanoid**: [Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence](https://behavior-humanoid.stanford.edu/ "2026_12-28-Stanford University-Pengyu Mo") [large-scale simulation benchmark, humanoid loco-manipulation, whole-body intelligence, daily tasks, onfigurable domain randomization, sim-to-real]
 
 ## (2) Autonomous Driving
 
@@ -2441,6 +2442,7 @@ Intelligence, Open-World Embodiments, comprehensive real-to-sim pipeline]
 > 167. **PointDiT**: [Pixel-Space Diffusion for Monocular Geometry Estimation](https://haofeixu.github.io/pointdit/ "2026_07_02-Google-Haofei Xu") [Pixel-Space Diffusion, Monocular Geometry Estimation, single-image 3D reconstruction]
 > 168. **FixAnything**: [3D-Consistent Rendering Refinement via Video Generative Priors](https://fix-anything.github.io/ "2026_08_24-Carnegie Mellon University-Khiem Vuong") [Novel View Synthesis, Video Diffusion Models, 3D Reconstruction]
 > 169. **LocateAnything**: [Fast and High-Quality Vision-Language Grounding with Parallel Box Decoding](https://research.nvidia.com/labs/lpr/locate-anything/ "2026-Hong Kong Polytechnic University-Shihao Wang") [VLMs, unified generative grounding and detection framework, Parallel Box Decoding]
+> 170. **Depth Pro 2**: [Sharp and Temporally Consistent Metric Monocular Depth](https://apple-aiml-research.github.io/ml-depth-pro-2/ "2026_11_19-Apple") [estimates sharp, metric, consistent depth, images, videos, full resolution]
 
 ## (2) Tools
 
